@@ -1,0 +1,517 @@
+[
+  {
+    "op": "core/column-split",
+    "engineConfig": {
+      "facets": [],
+      "mode": "row-based"
+    },
+    "columnName": "artists",
+    "guessCellType": true,
+    "removeOriginalColumn": true,
+    "mode": "separator",
+    "separator": ";",
+    "regex": false,
+    "maxColumns": 2,
+    "description": "Split column artists by separator"
+  },
+  {
+    "op": "core/column-rename",
+    "oldColumnName": "artists 2",
+    "newColumnName": "first_artist",
+    "description": "Rename column artists 2 to first_artist"
+  },
+  {
+    "op": "core/column-rename",
+    "oldColumnName": "artists 1",
+    "newColumnName": "artists",
+    "description": "Rename column artists 1 to artists"
+  },
+  {
+    "op": "core/column-rename",
+    "oldColumnName": "artists",
+    "newColumnName": "first artist",
+    "description": "Rename column artists to first artist"
+  },
+  {
+    "op": "core/column-rename",
+    "oldColumnName": "first_artist",
+    "newColumnName": "artists",
+    "description": "Rename column first_artist to artists"
+  },
+  {
+    "op": "core/mass-edit",
+    "engineConfig": {
+      "facets": [],
+      "mode": "row-based"
+    },
+    "columnName": "first artist",
+    "expression": "value",
+    "edits": [
+      {
+        "from": [
+          "Snake-Bite",
+          "Snakebite"
+        ],
+        "fromBlank": false,
+        "fromError": false,
+        "to": "Snake-Bite"
+      },
+      {
+        "from": [
+          "Jon McLaughlin",
+          "John McLaughlin"
+        ],
+        "fromBlank": false,
+        "fromError": false,
+        "to": "Jon McLaughlin"
+      },
+      {
+        "from": [
+          "Alex D'Castro",
+          "Alex D' Castro"
+        ],
+        "fromBlank": false,
+        "fromError": false,
+        "to": "Alex D'Castro"
+      },
+      {
+        "from": [
+          "Fisher",
+          "FISHER"
+        ],
+        "fromBlank": false,
+        "fromError": false,
+        "to": "Fisher"
+      },
+      {
+        "from": [
+          "Sabotage",
+          "Sabbotage"
+        ],
+        "fromBlank": false,
+        "fromError": false,
+        "to": "Sabotage"
+      },
+      {
+        "from": [
+          "Institute",
+          "Instituto"
+        ],
+        "fromBlank": false,
+        "fromError": false,
+        "to": "Institute"
+      },
+      {
+        "from": [
+          "Los Hermanos",
+          "LOS HERMANOS"
+        ],
+        "fromBlank": false,
+        "fromError": false,
+        "to": "Los Hermanos"
+      },
+      {
+        "from": [
+          "Vegas (Brazil)",
+          "Vegas (Brasil)"
+        ],
+        "fromBlank": false,
+        "fromError": false,
+        "to": "Vegas (Brazil)"
+      },
+      {
+        "from": [
+          "Iguinho e Lulinha",
+          "Iguinho & Lulinha"
+        ],
+        "fromBlank": false,
+        "fromError": false,
+        "to": "Iguinho e Lulinha"
+      },
+      {
+        "from": [
+          "Riber Ore",
+          "Riber Oré"
+        ],
+        "fromBlank": false,
+        "fromError": false,
+        "to": "Riber Ore"
+      },
+      {
+        "from": [
+          "Кето Джапаридзе",
+          "Кэто Джапаридзе"
+        ],
+        "fromBlank": false,
+        "fromError": false,
+        "to": "Кето Джапаридзе"
+      },
+      {
+        "from": [
+          "Nikolai Erdenko",
+          "Nikolay Erdenko"
+        ],
+        "fromBlank": false,
+        "fromError": false,
+        "to": "Nikolai Erdenko"
+      },
+      {
+        "from": [
+          "DEADLIFE",
+          "Deadlife"
+        ],
+        "fromBlank": false,
+        "fromError": false,
+        "to": "DEADLIFE"
+      },
+      {
+        "from": [
+          "Black Ryno",
+          "Blak Ryno"
+        ],
+        "fromBlank": false,
+        "fromError": false,
+        "to": "Black Ryno"
+      },
+      {
+        "from": [
+          "Daniel & Samuel",
+          "Daniel e Samuel"
+        ],
+        "fromBlank": false,
+        "fromError": false,
+        "to": "Daniel & Samuel"
+      }
+    ],
+    "description": "Mass edit cells in column first artist"
+  },
+  {
+    "op": "core/mass-edit",
+    "engineConfig": {
+      "facets": [],
+      "mode": "row-based"
+    },
+    "columnName": "first artist",
+    "expression": "value",
+    "edits": [
+      {
+        "from": [
+          "Angeloh",
+          "Angelov"
+        ],
+        "fromBlank": false,
+        "fromError": false,
+        "to": "Angeloh"
+      },
+      {
+        "from": [
+          "Yuri Morfessi",
+          "Yuriy Morfessi"
+        ],
+        "fromBlank": false,
+        "fromError": false,
+        "to": "Yuri Morfessi"
+      },
+      {
+        "from": [
+          "Preston",
+          "Presto?"
+        ],
+        "fromBlank": false,
+        "fromError": false,
+        "to": "Preston"
+      },
+      {
+        "from": [
+          "Desejo De Menina",
+          "Desejo de Menina"
+        ],
+        "fromBlank": false,
+        "fromError": false,
+        "to": "Desejo De Menina"
+      },
+      {
+        "from": [
+          "Johnny Dynamo",
+          "Johnny Dinamo"
+        ],
+        "fromBlank": false,
+        "fromError": false,
+        "to": "Johnny Dynamo"
+      },
+      {
+        "from": [
+          "Rainbow",
+          "RAINBOW."
+        ],
+        "fromBlank": false,
+        "fromError": false,
+        "to": "Rainbow"
+      }
+    ],
+    "description": "Mass edit cells in column first artist"
+  },
+  {
+    "op": "core/mass-edit",
+    "engineConfig": {
+      "facets": [],
+      "mode": "row-based"
+    },
+    "columnName": "first artist",
+    "expression": "value",
+    "edits": [
+      {
+        "from": [
+          "Juan D'Arienzo",
+          "La Juan D'Arienzo"
+        ],
+        "fromBlank": false,
+        "fromError": false,
+        "to": "Juan D'Arienzo"
+      },
+      {
+        "from": [
+          "Los Hermanos Carrion",
+          "Hermanos Carrion"
+        ],
+        "fromBlank": false,
+        "fromError": false,
+        "to": "Los Hermanos Carrion"
+      },
+      {
+        "from": [
+          "Christopher Zondaflex Tyler",
+          "Christopher \"Zondaflex\" Tyler"
+        ],
+        "fromBlank": false,
+        "fromError": false,
+        "to": "Christopher Zondaflex Tyler"
+      },
+      {
+        "from": [
+          "Francisco Canaro Y Su Orquesta Tipica",
+          "Francisco Canaro Y Su Orquesta"
+        ],
+        "fromBlank": false,
+        "fromError": false,
+        "to": "Francisco Canaro Y Su Orquesta Tipica"
+      }
+    ],
+    "description": "Mass edit cells in column first artist"
+  },
+  {
+    "op": "core/mass-edit",
+    "engineConfig": {
+      "facets": [],
+      "mode": "row-based"
+    },
+    "columnName": "first artist",
+    "expression": "value",
+    "edits": [
+      {
+        "from": [
+          "CRO",
+          "C-Ro",
+          "C.R.O"
+        ],
+        "fromBlank": false,
+        "fromError": false,
+        "to": "CRO"
+      },
+      {
+        "from": [
+          "Nu",
+          "NÜ"
+        ],
+        "fromBlank": false,
+        "fromError": false,
+        "to": "Nu"
+      },
+      {
+        "from": [
+          "N.I.N.A",
+          "NINA"
+        ],
+        "fromBlank": false,
+        "fromError": false,
+        "to": "N.I.N.A"
+      },
+      {
+        "from": [
+          "LiSA",
+          "LISA"
+        ],
+        "fromBlank": false,
+        "fromError": false,
+        "to": "LiSA"
+      },
+      {
+        "from": [
+          "SID",
+          "Sid"
+        ],
+        "fromBlank": false,
+        "fromError": false,
+        "to": "SID"
+      },
+      {
+        "from": [
+          "T.O.K",
+          "T.O.K."
+        ],
+        "fromBlank": false,
+        "fromError": false,
+        "to": "T.O.K"
+      },
+      {
+        "from": [
+          "Terra ",
+          "TERRA"
+        ],
+        "fromBlank": false,
+        "fromError": false,
+        "to": "Terra "
+      },
+      {
+        "from": [
+          "Luca",
+          "luca."
+        ],
+        "fromBlank": false,
+        "fromError": false,
+        "to": "Luca"
+      },
+      {
+        "from": [
+          "Omnia",
+          "OMNIA"
+        ],
+        "fromBlank": false,
+        "fromError": false,
+        "to": "Omnia"
+      },
+      {
+        "from": [
+          "Kura",
+          "Kúra"
+        ],
+        "fromBlank": false,
+        "fromError": false,
+        "to": "Kura"
+      },
+      {
+        "from": [
+          "ShinE",
+          "Shine"
+        ],
+        "fromBlank": false,
+        "fromError": false,
+        "to": "ShinE"
+      }
+    ],
+    "description": "Mass edit cells in column first artist"
+  },
+  {
+    "op": "core/mass-edit",
+    "engineConfig": {
+      "facets": [],
+      "mode": "row-based"
+    },
+    "columnName": "first artist",
+    "expression": "value",
+    "edits": [
+      {
+        "from": [
+          "M.A.N.D.Y.",
+          "Mandy"
+        ],
+        "fromBlank": false,
+        "fromError": false,
+        "to": "M.A.N.D.Y."
+      }
+    ],
+    "description": "Mass edit cells in column first artist"
+  },
+  {
+    "op": "core/row-reorder",
+    "mode": "row-based",
+    "sorting": {
+      "criteria": [
+        {
+          "valueType": "string",
+          "column": "track_id",
+          "blankPosition": 2,
+          "errorPosition": 1,
+          "reverse": false,
+          "caseSensitive": false
+        }
+      ]
+    },
+    "description": "Reorder rows"
+  },
+  {
+    "op": "core/blank-down",
+    "engineConfig": {
+      "facets": [],
+      "mode": "row-based"
+    },
+    "columnName": "track_id",
+    "description": "Blank down cells in column track_id"
+  },
+  {
+    "op": "core/row-removal",
+    "engineConfig": {
+      "facets": [
+        {
+          "type": "list",
+          "name": "track_id",
+          "expression": "isBlank(value)",
+          "columnName": "track_id",
+          "invert": false,
+          "omitBlank": false,
+          "omitError": false,
+          "selection": [
+            {
+              "v": {
+                "v": true,
+                "l": "true"
+              }
+            }
+          ],
+          "selectBlank": false,
+          "selectError": false
+        }
+      ],
+      "mode": "row-based"
+    },
+    "description": "Remove rows"
+  },
+  {
+    "op": "core/row-removal",
+    "engineConfig": {
+      "facets": [
+        {
+          "type": "list",
+          "name": "first artist",
+          "expression": "isNull(value)",
+          "columnName": "first artist",
+          "invert": false,
+          "omitBlank": false,
+          "omitError": false,
+          "selection": [
+            {
+              "v": {
+                "v": true,
+                "l": "true"
+              }
+            }
+          ],
+          "selectBlank": false,
+          "selectError": false
+        }
+      ],
+      "mode": "row-based"
+    },
+    "description": "Remove rows"
+  }
+]
