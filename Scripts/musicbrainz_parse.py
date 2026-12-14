@@ -22,5 +22,5 @@ for row in hf_query.itertuples():
     with open('Data/musicbrainz_query.json', 'a') as f:
         f.write(json.dumps(data, indent=3, sort_keys=True))
 
-print('Query complete, data stored in Data/musicbrainz_query.json')
+print('Query complete, data stored in Data/musicbrainz_query.json and in Box')
 
